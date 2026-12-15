@@ -9,10 +9,11 @@ int main()
     {
         cout << "Enter a number : ";
         cin >> n;
-        if(n % 10 == 0){
+        if (n % 10 == 0)
+        {
             break;
         }
-        cout<< "You entered "<<n<<endl;
+        cout << "You entered " << n << endl;
 
     } while (true);
 
