@@ -1,6 +1,25 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-int isPrime(int n){
-    
+bool isPrime(int n){
+    if (n==1){
+        return false;
+    }
+    for(int i=2;i*i<=n;i++){
+        if(n % i == 0){
+            return false;
+        }
+    }
+    return true;
+};
+void allPrime(int n){
+    for(int i=1;i<=n;i++){
+        if(isPrime(i)){
+            cout<<i<<" ";
+        }
+    }
+};
+int main(){
+     allPrime(50);
+    return 0;
 }
