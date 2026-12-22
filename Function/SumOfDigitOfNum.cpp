@@ -9,9 +9,10 @@ int sumOfDigitsOfNum(int n){
         res = res + lastDigit;
         n = n / 10;
     }
-    cout<<"The Sum of all numbers of Digits is "<< res;
+    return res;
 }
 int main(){
-    sumOfDigitsOfNum(644484564);
+    int n = 54265655;
+    cout<<"The Sum of all numbers of Digits is "<<sumOfDigitsOfNum(n);
     return 0;
 }
